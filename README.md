@@ -4,6 +4,9 @@
 
 [0xd9145CCE52D386f254917e481eB44e9943F39138](https://coston2-explorer.flare.network/address/0xd9145CCE52D386f254917e481eB44e9943F39138)
 
+<img width="1920" height="1200" alt="image" src="https://github.com/user-attachments/assets/53beb067-7ef4-4a4f-a1b4-853d4b6595a2" />
+
+
 ## Description
 
 This project provides a decentralized song playlist management system on the Coston2 Flare network. Users can add songs with title and artist information, view the number of songs in the playlist, and play a selected song via the smart contract. The system ensures transparent and immutable record-keeping of song additions and plays.
